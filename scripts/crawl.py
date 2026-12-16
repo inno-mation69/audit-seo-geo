@@ -163,7 +163,9 @@ def proxy_names():
 
 
 def check_target(url):
-    """Through a proxy, connect() only sees the proxy: the address requested has to be checked here."""
+    """Web addresses only: a site can redirect to file:///, a file of the person. Through a proxy, connect() only sees the proxy: the address requested has to be checked here."""
+    if up.urlsplit(url).scheme.lower() not in ("http", "https"):
+        raise OSError(f"not a web address, refused ({url[:60]})")
     host = (up.urlsplit(url).hostname or "").lower().rstrip(".")
     if not proxy_names() or host in ALLOWED_INTERNAL:
         return

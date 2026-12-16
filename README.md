@@ -585,7 +585,7 @@ Gemini had added up its own points wrong: the totals here are the sum of its sco
 | [`scripts/`](scripts/) | The Python tools |
 | [`assets/`](assets/) | The templates for the report and the webmaster's file, the questions to ask AI assistants |
 | [`example/`](example/) | A full report, on an invented site |
-| [`tests/`](tests/) | Twenty-six automatic checks of the scripts, on a fake site full of known defects and on a clean one. Run `python tests/run_tests.py .` |
+| [`tests/`](tests/) | Twenty-seven automatic checks of the scripts, on a fake site full of known defects and on a clean one. Run `python tests/run_tests.py .` |
 
 ## License
 

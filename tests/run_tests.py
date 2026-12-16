@@ -158,6 +158,9 @@ def main():
     m.ur.getproxies = lambda: {"no": "*"}  # what Python gives when only NO_PROXY is set
     r = m.Network(0, "en").one(box.base + "/")
     test("connection refused before anything is sent", r["code"] is None and "private address refused" in r["error"] and not box.seen, r)
+    local = __import__("pathlib").Path(__file__).resolve().as_uri()  # a file of this computer: a site can redirect to it
+    r = [m.Network(0, "en").one(u) for u in (local, "ftp://127.0.0.1:9/", "data:text/html,hello")]
+    test("no file of the computer is read, web addresses only", all(not x["body"] and "not a web address" in x.get("error", "") for x in r), [x.get("error") or x["body"][:40] for x in r])
 
     m.ur.getproxies = lambda: {"http": "http://127.0.0.1:" + box.base.rsplit(":", 1)[1], "https": "http://127.0.0.1:1"}  # the private server plays the proxy
     m.OPENER = m.ur.build_opener(m.ur.ProxyHandler(m.ur.getproxies()), m.NoFollow, m.GuardHTTP, m.GuardHTTPS)
