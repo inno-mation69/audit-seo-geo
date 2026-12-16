@@ -1,0 +1,1802 @@
+{
+ "P1": {
+  "title": "The goal of the audit is written down",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "P2": {
+  "title": "Access is given as read-only",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "P3": {
+  "title": "The free tools are connected right away",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "P4": {
+  "title": "The starting snapshot is taken",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "P5": {
+  "title": "The dates that distort the reading are noted",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A1": {
+  "title": "The important pages are in Google",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A2": {
+  "title": "No \"noindex\" set by mistake",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A3": {
+  "title": "The robots.txt file responds and blocks nothing useful",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A4": {
+  "title": "The firewall and the host let the good bots through",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A5": {
+  "title": "The Cloudflare settings are reviewed (if the site uses it)",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A6": {
+  "title": "The AI search bots are allowed",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A7": {
+  "title": "The choice on AI training is deliberate",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A8": {
+  "title": "The site is included in Google Search's AI",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A9": {
+  "title": "No tag forbids snippets by mistake",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A10": {
+  "title": "The important text is in the initial code",
+  "severity": "Blocking",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A11": {
+  "title": "The important pages are in Bing",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A12": {
+  "title": "The important pages are in Brave",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL (link with Claude); form: MEASURED, single study"
+ },
+ "A13": {
+  "title": "No penalty and no security alert",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A14": {
+  "title": "The site has not been silently hacked",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A15": {
+  "title": "Nothing private is visible",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "A16": {
+  "title": "Pages to be removed are removed the right way",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B1": {
+  "title": "One single URL per page, in https",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B2": {
+  "title": "The official version (canonical) is clear",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B3": {
+  "title": "Pages that are gone really answer 404 or 410",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B4": {
+  "title": "Redirects are short and of the right type",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B5": {
+  "title": "The server does not go down",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B6": {
+  "title": "The sitemap contains only good pages",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B7": {
+  "title": "Internal links are real links, with clear words",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B8": {
+  "title": "No important page is orphaned",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "B9": {
+  "title": "The phone version contains everything and can be read right away",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B10": {
+  "title": "The Back button works",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "PROHIBITED"
+ },
+ "B11": {
+  "title": "Real-world speed is good",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B12": {
+  "title": "No decision comes from a tool score",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "FALSE (myth)"
+ },
+ "B13": {
+  "title": "Pages are not too heavy",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL (2 MB and 64 MB); whole page: EXPERT OPINION"
+ },
+ "B14": {
+  "title": "Pagination and filters are under control",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "B15": {
+  "title": "Structured data is accurate and useful",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B16": {
+  "title": "The company is described only once, cleanly",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B17": {
+  "title": "Site name and icon display well in Google",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B18": {
+  "title": "Search engines are told about changes",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B19": {
+  "title": "Server logs are read (medium or large site)",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B20": {
+  "title": "Every release is checked",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "B21": {
+  "title": "The public cannot post spam",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "B22": {
+  "title": "URLs are simple and stable",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "B23": {
+  "title": "No time is wasted on minor topics",
+  "severity": "Minor",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C1": {
+  "title": "Each page answers the right need",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "C2": {
+  "title": "A real page for each offer",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "MEASURED (2 studies, correlation only)"
+ },
+ "C3": {
+  "title": "The page brings something the others do not have",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C4": {
+  "title": "The answer is at the top, in complete sentences",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL (Bing); effect: MEASURED, single study"
+ },
+ "C5": {
+  "title": "Title tag, main heading and URL say the same thing",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C6": {
+  "title": "The description makes people want to click",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C7": {
+  "title": "The facts are accurate and the same everywhere",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C8": {
+  "title": "The dates tell the truth",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C9": {
+  "title": "Readers know who is speaking and how to reach them",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C10": {
+  "title": "Texts written with AI are proofread",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C11": {
+  "title": "No mass-produced pages without value",
+  "severity": "Blocking",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": true,
+  "label": "PROHIBITED"
+ },
+ "C12": {
+  "title": "City pages are genuine",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "PROHIBITED (if nearly identical)"
+ },
+ "C13": {
+  "title": "Sensitive topics are handled by a named expert",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL (higher reliability required); named professional and register: EXPERT OPINION"
+ },
+ "C14": {
+  "title": "Comparisons and rankings are honest",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL; effect: MEASURED, single study"
+ },
+ "C15": {
+  "title": "The price is public and in text",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "MEASURED, single study"
+ },
+ "C16": {
+  "title": "The FAQ serves the reader",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OBSOLETE (Google display); AI gain: DISPUTED"
+ },
+ "C17": {
+  "title": "Images and documents are readable by a machine",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "C18": {
+  "title": "Old content is sorted, not razed",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL (deleting = last resort)"
+ },
+ "C19": {
+  "title": "Nearly won queries are worked on first",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "C20": {
+  "title": "The blog stays close to what is sold",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL; effect: DISPUTED"
+ },
+ "C21": {
+  "title": "Nothing is hidden or reserved for bots",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "PROHIBITED"
+ },
+ "C22": {
+  "title": "The content is yours, and the original comes up first",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "PROHIBITED (copying), often ILLEGAL (France and EU); republishing: OFFICIAL"
+ },
+ "C23": {
+  "title": "The proof can be verified",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION; fake testimonial: ILLEGAL (France and EU)"
+ },
+ "C24": {
+  "title": "The audit contains no myth",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "FALSE (myths)"
+ },
+ "D1": {
+  "title": "What AI assistants say about the company is true",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "D2": {
+  "title": "The list of questions is good and frozen",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "D3": {
+  "title": "Each question is asked several times, in neutral conditions",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "MEASURED"
+ },
+ "D4": {
+  "title": "Four results are counted separately",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "MEASURED (2 studies)"
+ },
+ "D5": {
+  "title": "The free AI reports are read every month",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "D6": {
+  "title": "The company is present on the sites that AI assistants cite",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "MEASURED (correlation)"
+ },
+ "D7": {
+  "title": "Google and ChatGPT are judged separately",
+  "severity": "Important",
+  "effort": "high",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "MEASURED (Google); DISPUTED (Bing and ChatGPT)"
+ },
+ "D8": {
+  "title": "The ChatGPT business profile is claimed by the company",
+  "severity": "Important",
+  "effort": "low",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL; opening in France: NOT VERIFIED"
+ },
+ "D9": {
+  "title": "No attempt to deceive AI assistants",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "PROHIBITED; fake reviews and fake sites: ILLEGAL (France and EU)"
+ },
+ "D10": {
+  "title": "No money spent on fake AI recipes",
+  "severity": "Minor",
+  "effort": "low",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "FALSE (myths)"
+ },
+ "D11": {
+  "title": "An AI agent can use the site",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "D12": {
+  "title": "Google's new European features are understood",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "D13": {
+  "title": "Readers can add the site to their favorites in Google",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "D14": {
+  "title": "The effect of AI work is proven with a control group",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "MEASURED, single study"
+ },
+ "D15": {
+  "title": "The paid AI tracking tool is useful",
+  "severity": "Important",
+  "effort": "low",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "D16": {
+  "title": "New features still closed or experimental can wait",
+  "severity": "Minor",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "E1": {
+  "title": "The business is entitled to a Google Business Profile",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "ask",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E2": {
+  "title": "The address on the profile is a real workplace",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "ask",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E3": {
+  "title": "One profile per location, under the real name",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "public",
+  "if": "local",
+  "quick": true,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E4": {
+  "title": "The primary category is the most specific one",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E5": {
+  "title": "The business owns its profile",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E6": {
+  "title": "The profile is complete and accurate",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E7": {
+  "title": "Real photos, useful posts",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E8": {
+  "title": "Verification and suspension are prepared for",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E9": {
+  "title": "Reviews are requested from everyone, with nothing offered",
+  "severity": "Important",
+  "effort": "low",
+  "level": "ask",
+  "if": "local",
+  "quick": true,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E10": {
+  "title": "Reviews are regular, recent and answered",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E11": {
+  "title": "Fake reviews, blackmail and missing reviews are handled properly",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E12": {
+  "title": "No self-awarded stars",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E13": {
+  "title": "Name, address and phone number are the same everywhere",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E14": {
+  "title": "The other maps are filled in",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E15": {
+  "title": "The page linked from the profile covers the service and the city",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E16": {
+  "title": "Rankings are measured on a map, not from the office",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "E17": {
+  "title": "Actions are tracked, not views",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "local",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: local"
+ },
+ "F1": {
+  "title": "The links received are known",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "F2": {
+  "title": "No links bought or exchanged in bulk",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "PROHIBITED; ILLEGAL (France and EU) if the advertising is hidden from the reader"
+ },
+ "F3": {
+  "title": "No panic over \"toxic links\"",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "FALSE (myth)"
+ },
+ "F4": {
+  "title": "Links to dead pages are recovered",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "F5": {
+  "title": "Real mentions arrive every quarter",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL; mentions and AI: MEASURED (correlation)"
+ },
+ "F6": {
+  "title": "Directories are chosen for their visitors",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "PROHIBITED (low-quality directories)"
+ },
+ "F7": {
+  "title": "No part of the site is rented out",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "PROHIBITED"
+ },
+ "F8": {
+  "title": "A purchased domain has a clean past",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "PROHIBITED (if the goal is ranking)"
+ },
+ "F9": {
+  "title": "Social networks are used to be found, not to \"rank higher\"",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "FALSE (myth of likes)"
+ },
+ "F10": {
+  "title": "YouTube is used where Google shows videos",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "MEASURED (Google)"
+ },
+ "F11": {
+  "title": "LinkedIn is public and original (business-to-business activities)",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL; citations by AI: DISPUTED"
+ },
+ "F12": {
+  "title": "Reddit, forums, GitHub: a person, not an ad",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "PROHIBITED, and ILLEGAL in France and the EU (posing as a customer)"
+ },
+ "F13": {
+  "title": "The brand is not confused with another",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "F14": {
+  "title": "Wikipedia and Wikidata: only if the criteria are met",
+  "severity": "Useful",
+  "effort": "high",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "F15": {
+  "title": "Providers are under control",
+  "severity": "Important",
+  "effort": "low",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "F16": {
+  "title": "The review platform is the one used in the trade",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "DISPUTED"
+ },
+ "G1": {
+  "title": "A foreign version exists only if the business serves that country",
+  "severity": "Important",
+  "effort": "low",
+  "level": "ask",
+  "if": "multilingual",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: multilingual"
+ },
+ "G2": {
+  "title": "One URL per language, with no forced redirect",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "multilingual",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: multilingual"
+ },
+ "G3": {
+  "title": "The hreflang tags point to each other",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "multilingual",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: multilingual"
+ },
+ "G4": {
+  "title": "Translations are reviewed and adapted",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "multilingual",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: multilingual"
+ },
+ "G5": {
+  "title": "Mandatory languages are respected",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "multilingual",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: multilingual"
+ },
+ "G6": {
+  "title": "Small search engines do not need a separate budget",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "G7": {
+  "title": "China, Russia, Korea, Czechia: only if targeted",
+  "severity": "Useful",
+  "effort": "high",
+  "level": "public",
+  "if": "distant-market",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: distant-market"
+ },
+ "G8": {
+  "title": "Results for a country are tested correctly",
+  "severity": "Useful",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "G9": {
+  "title": "The video that matters has its own page",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "G10": {
+  "title": "Photos can appear in Google Images and Lens",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "G11": {
+  "title": "Discover and News are a bonus",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "G12": {
+  "title": "Apps and marketplaces have their own rules",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "access",
+  "if": "app-or-marketplace",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: app-or-marketplace"
+ },
+ "H1": {
+  "title": "Shop: feed and pages say the same thing",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "access",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H2": {
+  "title": "Shop: photos, barcodes and variants are clean",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "access",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H3": {
+  "title": "Shop: out-of-stock and discontinued products are handled well",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H4": {
+  "title": "Shop: the product page really helps people choose",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H5": {
+  "title": "Shop: no reason for suspension",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "public",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H6": {
+  "title": "Shop: reviews and stars come from real buyers",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H7": {
+  "title": "Shop: what really exists in France is known",
+  "severity": "Useful",
+  "effort": "medium",
+  "level": "public",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "H8": {
+  "title": "Media: who writes, who pays, what date",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "media",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: media"
+ },
+ "H9": {
+  "title": "Online software: open pricing and documentation",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "software",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: software"
+ },
+ "H10": {
+  "title": "Directory or comparison site: data that others do not have",
+  "severity": "Important",
+  "effort": "high",
+  "level": "public",
+  "if": "directory",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: directory"
+ },
+ "H11": {
+  "title": "Regulated trades: their own rules are applied",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "regulated-trade",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: regulated-trade"
+ },
+ "H12": {
+  "title": "The site's tool (CMS) is set up properly",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "H13": {
+  "title": "Next.js or React site: correct rendering, codes and titles",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "H14": {
+  "title": "Migration: prepared line by line",
+  "severity": "Blocking",
+  "effort": "high",
+  "level": "ask",
+  "if": "migration",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: migration"
+ },
+ "H15": {
+  "title": "Migration: clean launch day",
+  "severity": "Blocking",
+  "effort": "low",
+  "level": "ask",
+  "if": "migration",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: migration"
+ },
+ "H16": {
+  "title": "Migration: monitored for a long time, with the risk announced",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "migration",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: migration"
+ },
+ "I1": {
+  "title": "Legal notice is complete",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "ILLEGAL in France if missing"
+ },
+ "I2": {
+  "title": "Cookie banner: refusing is as simple as accepting",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "ILLEGAL otherwise (France and EU)"
+ },
+ "I3": {
+  "title": "Analytics and session recording: framework chosen",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL (France and EU); advanced mode: DISPUTED"
+ },
+ "I4": {
+  "title": "Forms: clear information, single purpose",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "ILLEGAL if missing (France and EU)"
+ },
+ "I5": {
+  "title": "Email and phone prospecting within the rules",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "ILLEGAL in France without consent (consumers)"
+ },
+ "I6": {
+  "title": "Online sales: terms of sale, prices, mandatory buttons",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "public",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "I7": {
+  "title": "Genuine promotions",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "shop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: shop"
+ },
+ "I8": {
+  "title": "Accessibility (site usable with a disability): obligation verified",
+  "severity": "Important",
+  "effort": "high",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "ILLEGAL if the business is covered (France and EU)"
+ },
+ "I9": {
+  "title": "No fake reviews; review display rules respected",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "ILLEGAL (France and EU)"
+ },
+ "I10": {
+  "title": "Advertising disclosed: articles, links, influencers",
+  "severity": "Important",
+  "effort": "low",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "ILLEGAL if hidden (France and EU)"
+ },
+ "I11": {
+  "title": "Proven claims: \"No. 1\", labels, ecology",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "ILLEGAL if false (France and EU)"
+ },
+ "I12": {
+  "title": "Competitors mentioned fairly",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL (allowed under conditions, France and EU)"
+ },
+ "I13": {
+  "title": "Texts, images and data: rights in hand",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "ILLEGAL without rights (France and EU)"
+ },
+ "I14": {
+  "title": "AI is disclosed when the law requires it",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "ILLEGAL if hidden (France and EU)"
+ },
+ "I15": {
+  "title": "Attacks and disputes: the right route, quickly",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL (France)"
+ },
+ "J1": {
+  "title": "Real leads and sales are counted",
+  "severity": "Blocking",
+  "effort": "medium",
+  "level": "access",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "J2": {
+  "title": "The analytics tool is installed correctly",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "J3": {
+  "title": "Gaps between tools are explained",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL; rate: MEASURED, single study"
+ },
+ "J4": {
+  "title": "The reference is Search Console, in clicks",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "J5": {
+  "title": "A drop is diagnosed in order",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "access",
+  "if": "drop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: drop"
+ },
+ "J6": {
+  "title": "Expectations for recovery after a drop are realistic",
+  "severity": "Important",
+  "effort": "high",
+  "level": "access",
+  "if": "drop",
+  "quick": false,
+  "site_dependent": false,
+  "label": "only if: drop"
+ },
+ "J7": {
+  "title": "Visits from AI assistants are counted",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "J8": {
+  "title": "Every change is dated and tested",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "ask",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "J9": {
+  "title": "A one-page dashboard exists",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "K1": {
+  "title": "The offer is clear within 5 seconds",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": true,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "K2": {
+  "title": "Form and payment are simple",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "K3": {
+  "title": "Everyone can read and click",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL (standard)"
+ },
+ "K4": {
+  "title": "The site is up to date and all access is known",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "K5": {
+  "title": "A backup has already been restored",
+  "severity": "Important",
+  "effort": "low",
+  "level": "access",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "K6": {
+  "title": "Subdomains, headers and emergency plan",
+  "severity": "Important",
+  "effort": "low",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "K7": {
+  "title": "Stolen content or false complaint: response ready",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "public",
+  "if": "all",
+  "quick": false,
+  "site_dependent": true,
+  "label": "OFFICIAL"
+ },
+ "L1": {
+  "title": "Every finding has an example, a cause, a consequence",
+  "severity": "Important",
+  "effort": "medium",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ },
+ "L2": {
+  "title": "The result counts problems, without a score that hides them",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "L3": {
+  "title": "Ten actions at most, in the right order",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "EXPERT OPINION"
+ },
+ "L4": {
+  "title": "Nothing is promised",
+  "severity": "Important",
+  "effort": "low",
+  "level": "method",
+  "if": "all",
+  "quick": false,
+  "site_dependent": false,
+  "label": "OFFICIAL"
+ }
+}
