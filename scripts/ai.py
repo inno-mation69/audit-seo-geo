@@ -4,7 +4,7 @@
 1) See the price, without spending anything:
    python ai.py --questions questions.txt --brand "Name" --site example.com --out folder
 2) Ask the questions, with the consent of the person who pays:
-   ... same command ... --max-spend 1.50        (in dollars; key read from OPENROUTER_API_KEY)
+   ... same command ... --max-spend 1.50 --key-file my-key.txt        (in dollars; the file holds your OpenRouter key, nothing else)
 3) Without a key: count answers copied by hand from the real applications
    ... same command ... --answers answers.md
 
@@ -187,6 +187,7 @@ def main():
     ap.add_argument("--runs", type=int, default=1, help="number of times each question is asked to each AI")
     ap.add_argument("--country", default="US")
     ap.add_argument("--max-spend", type=float, default=0, help="in dollars, for the whole folder, earlier runs included. Without it, the script gives the price and stops")
+    ap.add_argument("--key-file", help="text file that holds your OpenRouter key, kept outside the audit folder: never display it")
     ap.add_argument("--recount", action="store_true", help="do the count again on the answers already received, without asking for any")
     ap.add_argument("--answers", help="file of answers copied by hand")
     a = ap.parse_args()
@@ -220,9 +221,9 @@ def main():
         if not a.max_spend and T:
             print("Nothing was sent. Ask for the consent of the person who pays, then add --max-spend. Without a key: ask the questions by hand and use --answers.")
             return
-        key = os.environ.get("OPENROUTER_API_KEY")
+        key = open(a.key_file, encoding="utf-8-sig").read().strip() if a.key_file else None
         if not key and T:
-            sys.exit("Key missing: set OPENROUTER_API_KEY, or ask the questions by hand (--answers).")
+            sys.exit("Key missing: give --key-file, or ask the questions by hand (--answers).")
         lock, spent, reserved, missed = threading.Lock(), [sum(r.get("cost") or 0 for r in R)], [0.0], []
         already, empty, alone = spent[0], [], threading.Lock()
         if T and spent[0] + max(AI.get(i, ("", 0.1))[1] for i in chosen) * 1.6 > a.max_spend:

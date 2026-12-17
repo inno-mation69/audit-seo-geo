@@ -103,7 +103,7 @@ Menus change: open the vendor's help before writing a path in the report.
 
 **PageSpeed Insights** (pagespeed.web.dev)
 - When: on the home page and one page per template. Start with mobile.
-- How: `python scripts/speed.py URL --out audit`, which asks Google for the real figures, then runs its own test to find the cause. Without a key, Google often refuses: create a free key in Google Cloud and put it in `GOOGLE_API_KEY`, or paste the address into pagespeed.web.dev.
+- How: `python scripts/speed.py URL --out audit`, which asks Google for the real figures, then runs its own test to find the cause. Without a key, Google often refuses: create a free key in Google Cloud save it in a text file and add `--key-file that-file.txt`, or paste the address into pagespeed.web.dev.
 - Google has announced that real-visitor figures will leave the PageSpeed API (date not given, seen on 2026-12-15). They will stay in CrUX.
 - Read: the top block, "Discover what your real users are experiencing", meaning real visitors over 28 days. LCP 2.5 s at most, INP 200 ms at most, CLS 0.1 at most. The score out of 100 comes from a lab test: it helps to look for the cause, it does not judge the site.
 - No real data: the site has too few Chrome visits. Write it down.
@@ -117,7 +117,7 @@ Menus change: open the vendor's help before writing a path in the report.
 - Read: errors first, then compare each value with what is visible on the page. "Valid" does not mean "displayed by Google".
 
 **Question the AI assistants**: follow `assets/ai-questions.md`.
-- By program: `ai.py` asks ChatGPT, Gemini, Claude and Perplexity the questions with their web search. You need an OpenRouter key (`OPENROUTER_API_KEY`) and should allow $0.01 to $0.15 per answer. Run it first without `--max-spend`: it gives the price. The API does not always answer like the app: say so.
+- By program: `ai.py` asks ChatGPT, Gemini, Claude and Perplexity the questions with their web search. You need an OpenRouter key, saved in a text file outside the audit folder and given with `--key-file`, and should allow $0.01 to $0.15 per answer. Run it first without `--max-spend`: it gives the price. The API does not always answer like the app: say so.
 - By hand, free: private window, no account, a new conversation for each question. Note the date, the AI assistant, the answer and the sites cited. If the agent has no real access to these AI assistants, give the questions to the owner and write "Not checked".
 
 **AI visibility testers**: HubSpot AI Search Grader, Ahrefs AI Visibility Checker, Semrush AI Visibility

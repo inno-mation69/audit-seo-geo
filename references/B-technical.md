@@ -114,7 +114,7 @@ Important · low effort · Rule for the auditor · FALSE (myth)
 
 Important · medium effort · Public · OFFICIAL (2 MB and 64 MB); whole page: EXPERT OPINION
 
-- How to check: curl -s --compressed URL | wc -c on the largest pages. Then the whole page, scrolled to the bottom: lazy-loaded images, videos and scripts included.
+- How to check: The code weight in crawl.md, on the largest pages. Then the whole page, scrolled to the bottom: lazy-loaded images, videos and scripts included.
 - Good result: HTML under 2 MB uncompressed (aim for much less), PDF under 64 MB: Google's limits. Common rule of thumb for the whole page on a phone: less than 3 MB, and no image over 300 KB without a reason.
 - Mistake to avoid: Looking at the compressed size. Whatever exceeds the limit is ignored without any message. Saying "pass" after weighing the code alone: images often weigh ten times more.
 - Sources: https://developers.google.com/search/docs/crawling-indexing/googlebot https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers

@@ -16,12 +16,12 @@ The scripts save the pages they read, the screenshots and the report in the audi
 | Services that site loads (statistics, ads, maps) | What a browser sends when it opens the page | `screen.py`, `speed.py` |
 | web.archive.org | The domain name of the audited site | `crawl.py`, to find old addresses |
 | Google Tag Manager | The public container ID of the site | `crawl.py` and `gtm.py`, if the site uses one |
-| Google PageSpeed Insights | The addresses to test, and your Google key if you set `GOOGLE_API_KEY` | `speed.py` |
+| Google PageSpeed Insights | The addresses to test, and your Google key if you give one with `--key-file` | `speed.py` |
 | Google Search Console and Google Analytics | Read-only requests, signed with your own service account key | `access.py --key`, only if you give a key |
 | Google Search Status | Nothing about you or the site | `access.py`, to get the dates of Google updates |
-| OpenRouter, which passes it to the AI models | The questions you prepared and the country, with your key `OPENROUTER_API_KEY` | `ai.py`, only with a key and a spending limit you set with `--max-spend` |
+| OpenRouter, which passes it to the AI models | The questions you prepared and the country, with your OpenRouter key | `ai.py`, only if you give a key with `--key-file` and a spending limit with `--max-spend` |
 
-Each key is sent only to the service it belongs to. The scripts do not write it in the report.
+The scripts never look for keys on your computer: you name the file that holds each one. Each key is sent only to the service it belongs to. The scripts do not write it in the report.
 
 These services have their own privacy policies: [Google](https://policies.google.com/privacy), [OpenRouter](https://openrouter.ai/privacy), [Internet Archive](https://archive.org/about/terms). What Claude reads during the audit is covered by [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy).
 

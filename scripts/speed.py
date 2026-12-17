@@ -6,7 +6,7 @@ Writes speed.md (to read) and speed.json. Needs Chrome, Edge or Chromium already
 
 This is a TEST on this computer, simulating a phone and a slow 4G connection. It finds the causes; it does not say what real visitors
 experience. Their figures come from Google. The script asks PageSpeed Insights for them, which often refuses without a key (shared quota used up):
-set GOOGLE_API_KEY (free key), or give --key with a service account (needs the Python packages google-auth and requests).
+give --key-file with a text file that holds a free Google key, or --key with a service account (needs the Python packages google-auth and requests).
 """
 import argparse, collections, json, os, re, shutil, statistics, subprocess, sys, tempfile, time
 import urllib.error, urllib.parse as up, urllib.request as ur
@@ -190,6 +190,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--runs", type=int, default=3)
     ap.add_argument("--key", help="Google service account file: never display it")
+    ap.add_argument("--key-file", help="text file that holds a free PageSpeed Insights key: never display it")
     ap.add_argument("--google-only", action="store_true", help="figures of real visitors, without opening the site: for when it refuses visits")
     ap.add_argument("--ignore-alert", action="store_true", help="open the site even though crawl.py saw a hacker script on it: only if the owner confirmed that this script is theirs")
     ap.add_argument("--chrome")
@@ -200,7 +201,8 @@ def main():
     if not browser and not a.google_only:
         sys.exit("No browser found. Open pagespeed.web.dev by hand, or write \"Not checked\".")
     os.makedirs(a.out, exist_ok=True)
-    R, key, token = [], os.environ.get("GOOGLE_API_KEY"), None
+    R, token = [], None
+    key = open(a.key_file, encoding="utf-8-sig").read().strip() if a.key_file else None
     if a.key:
         from google.auth.transport.requests import Request
         from google.oauth2 import service_account
