@@ -5,7 +5,7 @@ Nothing to install, with the exported files (Search Console > Performance > Expo
    python access.py --export export.zip [--export-before old.zip] --site example.com --brand "Name" --out folder
    --export-before: same length, comparison period (preferably the year before).
 
-With a Google service account that is allowed to READ (pip install google-auth requests): everything is requested at once.
+With a Google service account that is allowed to READ (needs the Python packages google-auth and requests): everything is requested at once.
    python access.py --key key.json --property sc-domain:example.com --site example.com --brand "Name" --out folder [--ga4 123456789] [--key-pages url url ...]
 
 Writes access.md (to read) and access.json. Changes nothing: the rights requested from Google are read-only.
@@ -66,7 +66,7 @@ class Google:
             from google.auth.transport.requests import Request
             from google.oauth2 import service_account
         except ImportError:
-            sys.exit("Install google-auth and requests (pip install google-auth requests), or use --export.")
+            sys.exit("The Python packages google-auth and requests are missing. Install them, or use --export.")
         c = service_account.Credentials.from_service_account_file(key, scopes=SCOPES)
         c.refresh(Request())
         self.token = c.token

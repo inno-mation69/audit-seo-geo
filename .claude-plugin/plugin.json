@@ -1,0 +1,18 @@
+{
+  "name": "audit-seo-geo",
+  "displayName": "Audit SEO GEO by Inno-Mation",
+  "version": "1.0.0",
+  "description": "Audit any website for Google, Bing, Brave and AI answers: 180 checks, evidence for each problem, a PDF report and ready-to-apply fixes.",
+  "author": {
+    "name": "Inno-Mation",
+    "url": "https://inno-mation.com"
+  },
+  "homepage": "https://github.com/inno-mation69/audit-seo-geo",
+  "repository": "https://github.com/inno-mation69/audit-seo-geo",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "seo-audit", "ai-search", "local-seo", "technical-seo"],
+  "icon": "./images/icon.png",
+  "documentationUrl": "https://github.com/inno-mation69/audit-seo-geo#readme",
+  "supportUrl": "https://github.com/inno-mation69/audit-seo-geo/issues",
+  "privacyPolicyUrl": "https://github.com/inno-mation69/audit-seo-geo/blob/main/PRIVACY.md"
+}

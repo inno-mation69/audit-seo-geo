@@ -1,8 +1,8 @@
-<img src="images/banner.png" alt="Can Google and AI find your website? The 180 checks of audit-seo-geo, sorted by subject and severity." width="100%">
+![Can Google and AI find your website? The 180 checks of audit-seo-geo, sorted by subject and severity.](images/banner.png)
 
 **audit-seo-geo** is a skill for [Claude Code](https://claude.com/claude-code). You give it the address of a website. It looks for what keeps the site out of Google, Bing and Brave, or out of the answers of ChatGPT, Claude, Gemini and Perplexity. You get a PDF report, in your language, with the fixes.
 
-**Contents**: [Install](#install) · [The report](#the-report) · [The method](#the-method) · [The tools](#the-tools) · [Which tool for which improvement](#which-tool-for-which-improvement) · [The 180 checks](#the-180-checks) · [Advice not to follow](#advice-not-to-follow) · [Comparison with claude-seo](#comparison-with-claude-seo) · [Cost and limits](#cost-and-limits) · [What is in this repository](#what-is-in-this-repository) · [License](#license)
+**Contents**: [Install](#install) · [The report](#the-report) · [The method](#the-method) · [The tools](#the-tools) · [Which tool for which improvement](#which-tool-for-which-improvement) · [The 180 checks](#the-180-checks) · [Advice not to follow](#advice-not-to-follow) · [Comparison with claude-seo](#comparison-with-claude-seo) · [Cost and limits](#cost-and-limits) · [Privacy](#privacy) · [What is in this repository](#what-is-in-this-repository) · [License](#license)
 
 ## Install
 
@@ -29,11 +29,11 @@ The number of checks depends on the type of site: an online store does not have 
 
 The first page says where the site stands and where to start.
 
-<a href="example/report.pdf"><img src="images/report-summary.png" alt="First page of the sample report: two blocking points, a table with the status of the checks and three actions to do first." width="100%"></a>
+[![First page of the sample report: two blocking points, a table with the status of the checks and three actions to do first.](images/report-summary.png)](https://github.com/inno-mation69/audit-seo-geo/releases/download/v1.0.0/sample-report.pdf)
 
 Each problem comes with its evidence, its fix, the person in charge and the way to check.
 
-<a href="example/report.pdf"><img src="images/report-fix.png" alt="One problem from the sample report: opening hours differ between the site, Facebook and ChatGPT's answer." width="100%"></a>
+[![One problem from the sample report: opening hours differ between the site, Facebook and ChatGPT's answer.](images/report-fix.png)](https://github.com/inno-mation69/audit-seo-geo/releases/download/v1.0.0/sample-report.pdf)
 
 The report also contains:
 
@@ -45,11 +45,11 @@ The report also contains:
 
 Two files come with it. `paste-ready.md` gives the webmaster the titles, descriptions, structured data and redirects to copy. `appendix.md` gives the status and evidence of every check.
 
-[Open the full sample report](example/report.pdf). The bakery is invented.
+[Open the full sample report (PDF)](https://github.com/inno-mation69/audit-seo-geo/releases/download/v1.0.0/sample-report.pdf), or read its [text version](example/report.md). The bakery is invented.
 
 ## The method
 
-<img src="images/method.png" alt="Five steps: scope, collect, judge, conclude, write." width="100%">
+![Five steps: scope, collect, judge, conclude, write.](images/method.png)
 
 - It looks and changes nothing. It fills in no form and orders nothing.
 - What it could not see is marked "Not checked", never "Pass".
@@ -520,10 +520,9 @@ How to check each point: [Delivering the report sheet](references/L-handover.md)
 
 **8 wins for audit-seo-geo, 2 for claude-seo, on 10 sites.** Only 2 of the wins are clear. Average: 24.9 against 22.8 out of 30.
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/scores-audit-seo-geo-dark.png"><img src="images/scores-audit-seo-geo-light.png" alt="Scores of audit-seo-geo: average, by criterion and by site." width="415"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/scores-claude-seo-dark.png"><img src="images/scores-claude-seo-light.png" alt="Scores of claude-seo: average, by criterion and by site." width="415"></picture>
-</p>
+![Scores of audit-seo-geo: average, by criterion and by site.](images/scores-audit-seo-geo-light.png)
+
+![Scores of claude-seo: average, by criterion and by site.](images/scores-claude-seo-light.png)
 
 For each site, a judge read both reports without knowing who wrote them, checked the facts on the site, then scored six criteria out of 5. The judge chooses on the whole and can prefer the audit with slightly fewer points.
 
@@ -575,6 +574,12 @@ Gemini had added up its own points wrong: the totals here are the sum of its sco
 - **The English edition is young**: one real US site so far, plus the automatic checks. If something breaks, please open an issue.
 - **Law**: the legal checks describe France and the European Union. Elsewhere, skip them and ask a local lawyer. In France and the EU, have them confirmed by a professional.
 - **Date of the rules**: December 15, 2026. After three months, check again the ones about robots and AI assistants.
+
+## Privacy
+
+The scripts run on your computer, and Inno-Mation receives nothing. They contact the audited site, the competitors you name, web.archive.org and Google's public services (PageSpeed Insights, Search Status, Tag Manager). Search Console, Analytics and OpenRouter are contacted only if you give a key, and each key goes only to its own service. Details: [PRIVACY.md](PRIVACY.md).
+
+Questions or problems: open an [issue](https://github.com/inno-mation69/audit-seo-geo/issues) or write to contact@inno-mation.com.
 
 ## What is in this repository
 

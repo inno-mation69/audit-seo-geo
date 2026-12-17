@@ -6,7 +6,7 @@ Writes speed.md (to read) and speed.json. Needs Chrome, Edge or Chromium already
 
 This is a TEST on this computer, simulating a phone and a slow 4G connection. It finds the causes; it does not say what real visitors
 experience. Their figures come from Google. The script asks PageSpeed Insights for them, which often refuses without a key (shared quota used up):
-set GOOGLE_API_KEY (free key), or give --key with a service account (pip install google-auth requests).
+set GOOGLE_API_KEY (free key), or give --key with a service account (needs the Python packages google-auth and requests).
 """
 import argparse, collections, json, os, re, shutil, statistics, subprocess, sys, tempfile, time
 import urllib.error, urllib.parse as up, urllib.request as ur
